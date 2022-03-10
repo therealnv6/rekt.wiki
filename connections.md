@@ -31,4 +31,4 @@ Redis
         hostname = "127.0.0.1", // 127.0.0.1 is the default value, this is the hostname redis is located on.
         port = 6379 // 6379 is the default value, this is the port where redis is located on the designated host.
     )
-``
+```
