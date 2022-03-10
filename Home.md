@@ -8,7 +8,7 @@ Please read the following to get started with `commands`:
   * [maven](https://github.com/devrawr/rekt/wiki/gradle)
 
 * General
-* [Creating a connection to Redis](https://github.com/devrawr/rekt/wiki/connections)
+  * [Creating a connection to Redis](https://github.com/devrawr/rekt/wiki/connections)
 
 * Caching Data
   * [hset, hget](https://github.com/devrawr/rekt/wiki/hashset)
