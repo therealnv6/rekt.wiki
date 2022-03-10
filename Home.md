@@ -1,4 +1,4 @@
-⚠️ This wiki is still being worked on! ⚠️
+# ⚠️ This wiki is still being worked on! ⚠️
 
 Welcome to the commands wiki!
 
